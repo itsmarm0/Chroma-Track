@@ -1,0 +1,159 @@
+{
+  "dataset": "procedural synthetic parts; not real-world validation",
+  "scenes": 24,
+  "ground_truth_objects": 192,
+  "true_positives": 188,
+  "false_positives": 0,
+  "false_negatives": 4,
+  "precision": 1.0,
+  "recall": 0.9791666666666666,
+  "shape_accuracy_on_matches": 1.0,
+  "mean_matched_bbox_iou": 0.9610709795548122,
+  "matching": "one-to-one same-color box IoU >= 0.50; shape evaluated separately",
+  "cases": [
+    {
+      "scene": 0,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "scene": 1,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 2,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 3,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 4,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 5,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 6,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "scene": 7,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 9,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 10,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 11,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 12,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "scene": 13,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 14,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 15,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 16,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 17,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 18,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "scene": 19,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 20,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 21,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 22,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "scene": 23,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    }
+  ]
+}

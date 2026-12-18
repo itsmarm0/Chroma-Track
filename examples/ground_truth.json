@@ -1,0 +1,82 @@
+[
+  {
+    "color": "red",
+    "shape": "circle",
+    "bbox": [
+      87,
+      112,
+      87,
+      87
+    ]
+  },
+  {
+    "color": "yellow",
+    "shape": "triangle",
+    "bbox": [
+      270,
+      103,
+      101,
+      95
+    ]
+  },
+  {
+    "color": "blue",
+    "shape": "rectangle",
+    "bbox": [
+      445,
+      103,
+      131,
+      95
+    ]
+  },
+  {
+    "color": "green",
+    "shape": "square",
+    "bbox": [
+      645,
+      100,
+      111,
+      111
+    ]
+  },
+  {
+    "color": "red",
+    "shape": "rectangle",
+    "bbox": [
+      72,
+      332,
+      117,
+      87
+    ]
+  },
+  {
+    "color": "purple",
+    "shape": "circle",
+    "bbox": [
+      276,
+      331,
+      89,
+      89
+    ]
+  },
+  {
+    "color": "orange",
+    "shape": "square",
+    "bbox": [
+      455,
+      320,
+      111,
+      111
+    ]
+  },
+  {
+    "color": "cyan",
+    "shape": "triangle",
+    "bbox": [
+      650,
+      328,
+      101,
+      95
+    ]
+  }
+]

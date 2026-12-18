@@ -1,0 +1,138 @@
+[
+  {
+    "color": "blue",
+    "shape": "rectangle",
+    "bbox": [
+      446,
+      104,
+      129,
+      93
+    ],
+    "center": [
+      510,
+      150
+    ],
+    "area": 7700.0,
+    "circularity": 0.6491,
+    "track_id": null
+  },
+  {
+    "color": "cyan",
+    "shape": "triangle",
+    "bbox": [
+      652,
+      330,
+      97,
+      93
+    ],
+    "center": [
+      700,
+      391
+    ],
+    "area": 4686.0,
+    "circularity": 0.5759,
+    "track_id": null
+  },
+  {
+    "color": "green",
+    "shape": "square",
+    "bbox": [
+      646,
+      101,
+      109,
+      109
+    ],
+    "center": [
+      700,
+      155
+    ],
+    "area": 6623.0,
+    "circularity": 0.6933,
+    "track_id": null
+  },
+  {
+    "color": "orange",
+    "shape": "square",
+    "bbox": [
+      456,
+      321,
+      109,
+      109
+    ],
+    "center": [
+      510,
+      375
+    ],
+    "area": 6920.5,
+    "circularity": 0.689,
+    "track_id": null
+  },
+  {
+    "color": "purple",
+    "shape": "circle",
+    "bbox": [
+      277,
+      331,
+      87,
+      89
+    ],
+    "center": [
+      320,
+      375
+    ],
+    "area": 5950.0,
+    "circularity": 0.8926,
+    "track_id": null
+  },
+  {
+    "color": "red",
+    "shape": "circle",
+    "bbox": [
+      88,
+      112,
+      85,
+      87
+    ],
+    "center": [
+      130,
+      155
+    ],
+    "area": 5645.5,
+    "circularity": 0.8765,
+    "track_id": null
+  },
+  {
+    "color": "red",
+    "shape": "rectangle",
+    "bbox": [
+      73,
+      333,
+      115,
+      85
+    ],
+    "center": [
+      130,
+      375
+    ],
+    "area": 6322.0,
+    "circularity": 0.6561,
+    "track_id": null
+  },
+  {
+    "color": "yellow",
+    "shape": "triangle",
+    "bbox": [
+      272,
+      105,
+      97,
+      93
+    ],
+    "center": [
+      320,
+      166
+    ],
+    "area": 4686.0,
+    "circularity": 0.5759,
+    "track_id": null
+  }
+]

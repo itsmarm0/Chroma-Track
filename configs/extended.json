@@ -1,0 +1,19 @@
+{
+  "min_area": 350,
+  "max_area_fraction": 0.35,
+  "kernel_size": 5,
+  "colors": [
+    {"name":"brown", "lower":[9,100,45], "upper":[19,255,129]},
+    {"name":"red", "lower":[170,100,70], "upper":[8,255,255]},
+    {"name":"orange", "lower":[9,100,130], "upper":[19,255,255]},
+    {"name":"yellow", "lower":[20,100,100], "upper":[34,255,255]},
+    {"name":"green", "lower":[35,75,70], "upper":[84,255,255]},
+    {"name":"cyan", "lower":[85,100,80], "upper":[99,255,255]},
+    {"name":"blue", "lower":[100,100,65], "upper":[129,255,255]},
+    {"name":"purple", "lower":[130,75,65], "upper":[159,255,255]},
+    {"name":"pink", "lower":[160,90,90], "upper":[169,255,255]},
+    {"name":"black", "lower":[0,0,0], "upper":[179,255,30]},
+    {"name":"gray", "lower":[0,0,31], "upper":[179,35,199]},
+    {"name":"white", "lower":[0,0,200], "upper":[179,35,255]}
+  ]
+}
